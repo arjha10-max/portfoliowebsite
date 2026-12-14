@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 620" width="1360" height="620" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#D5D8DE"/></pattern>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2430" flood-opacity="0.12"/></filter>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9 z" fill="#A3A9B3"/></marker>
+</defs>
+<rect width="1360" height="620" fill="#F6F7F9"/><rect width="1360" height="620" fill="url(#dots)"/>
+<text x="40" y="54" font-size="24" font-weight="700" fill="#1F2430">Campaign Launcher</text>
+<text x="40" y="80" font-size="14" font-weight="400" fill="#6B7280">Workflow: one approved plan in, launch-ready Google and Meta files out</text>
+
+<rect x="40" y="248" width="210" height="120" rx="18" fill="#FFFFFF" stroke="#F2674F" stroke-width="2.5" filter="url(#sh)"/>
+<text x="145" y="290" font-size="16" font-weight="600" fill="#1F2430" text-anchor="middle">Approved plan</text>
+<text x="145" y="316" font-size="12" fill="#6B7280" text-anchor="middle">One YAML file with budgets,</text>
+<text x="145" y="334" font-size="12" fill="#6B7280" text-anchor="middle">audiences, ads and keywords</text>
+
+<rect x="300" y="248" width="230" height="120" rx="18" fill="#FFFFFF" stroke="#4F6BED" stroke-width="2.5" filter="url(#sh)"/>
+<text x="415" y="290" font-size="16" font-weight="600" fill="#1F2430" text-anchor="middle">Guardrail checks</text>
+<text x="415" y="316" font-size="12" fill="#6B7280" text-anchor="middle">8 rules learned from the data.</text>
+<text x="415" y="334" font-size="12" fill="#6B7280" text-anchor="middle">Errors stop the build</text>
+
+<rect x="580" y="248" width="230" height="120" rx="18" fill="#FFFFFF" stroke="#9B5DE5" stroke-width="2.5" filter="url(#sh)"/>
+<text x="695" y="290" font-size="16" font-weight="600" fill="#1F2430" text-anchor="middle">Forecast</text>
+<text x="695" y="316" font-size="12" fill="#6B7280" text-anchor="middle">Cautious and best case,</text>
+<text x="695" y="334" font-size="12" fill="#6B7280" text-anchor="middle">plus two stress tests</text>
+
+<rect x="300" y="430" width="230" height="96" rx="18" fill="#FFFFFF" stroke="#F2674F" stroke-width="2" stroke-dasharray="7 6" filter="url(#sh)"/>
+<text x="415" y="468" font-size="15" font-weight="600" fill="#1F2430" text-anchor="middle">Warnings build PAUSED</text>
+<text x="415" y="490" font-size="12" fill="#6B7280" text-anchor="middle">Placeholders, unverified geo</text>
+<text x="415" y="506" font-size="12" fill="#6B7280" text-anchor="middle">gate, missing creative</text>
+
+<rect x="860" y="160" width="250" height="84" rx="18" fill="#FFFFFF" stroke="#1FA97A" stroke-width="2.5" filter="url(#sh)"/>
+<text x="985" y="192" font-size="15" font-weight="600" fill="#1F2430" text-anchor="middle">Google Ads Editor file</text>
+<text x="985" y="214" font-size="12" fill="#6B7280" text-anchor="middle">CSV, ready to import</text>
+
+<rect x="860" y="266" width="250" height="84" rx="18" fill="#FFFFFF" stroke="#1FA97A" stroke-width="2.5" filter="url(#sh)"/>
+<text x="985" y="298" font-size="15" font-weight="600" fill="#1F2430" text-anchor="middle">Meta bulk import file</text>
+<text x="985" y="320" font-size="12" fill="#6B7280" text-anchor="middle">CSV, ready to import</text>
+
+<rect x="860" y="372" width="250" height="84" rx="18" fill="#FFFFFF" stroke="#1FA97A" stroke-width="2.5" filter="url(#sh)"/>
+<text x="985" y="404" font-size="15" font-weight="600" fill="#1F2430" text-anchor="middle">Launch summary</text>
+<text x="985" y="426" font-size="12" fill="#6B7280" text-anchor="middle">Budgets, forecast, warnings,</text>
+<text x="985" y="442" font-size="12" fill="#6B7280" text-anchor="middle">manual steps</text>
+
+<rect x="1160" y="248" width="170" height="120" rx="18" fill="#FFFFFF" stroke="#1F9BD1" stroke-width="2.5" filter="url(#sh)"/>
+<text x="1245" y="290" font-size="16" font-weight="600" fill="#1F2430" text-anchor="middle">Human review</text>
+<text x="1245" y="316" font-size="12" fill="#6B7280" text-anchor="middle">Preview in each tool,</text>
+<text x="1245" y="334" font-size="12" fill="#6B7280" text-anchor="middle">then enable</text>
+
+<line x1="252" y1="308" x2="296" y2="308" stroke="#A3A9B3" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="532" y1="308" x2="576" y2="308" stroke="#A3A9B3" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="415" y1="370" x2="415" y2="426" stroke="#A3A9B3" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<line x1="812" y1="308" x2="856" y2="202" stroke="#A3A9B3" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="812" y1="308" x2="856" y2="308" stroke="#A3A9B3" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="812" y1="308" x2="856" y2="414" stroke="#A3A9B3" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1112" y1="202" x2="1156" y2="308" stroke="#A3A9B3" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1112" y1="308" x2="1156" y2="308" stroke="#A3A9B3" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1112" y1="414" x2="1156" y2="308" stroke="#A3A9B3" stroke-width="2" marker-end="url(#arr)"/>
+
+<text x="40" y="588" font-size="13" fill="#6B7280">Dry run: it writes files and never calls the Meta or Google APIs.</text>
+</svg>

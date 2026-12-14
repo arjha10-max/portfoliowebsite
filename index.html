@@ -164,7 +164,7 @@
   <section class="section wrap" id="ai-agents">
     <header class="section-head">
       <h2>AI agents and workflows</h2>
-      <p>A research assistant I built for my own strategy work.</p>
+      <p>A research assistant for strategy work, and a launch builder for activation.</p>
     </header>
 
     <article class="agent">
@@ -254,6 +254,112 @@
             </tr>
           </tbody>
         </table>
+      </div>
+    </article>
+
+    <article class="agent" id="campaign-launcher">
+      <div class="agent-top">
+        <div>
+          <h3>Campaign Launcher</h3>
+          <p class="case-sub">One approved plan in. Launch-ready Google and Meta files out, checked against the guardrails the data taught us.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/arjha10-max/CampaignLauncher" target="_blank" rel="noopener">View the GitHub repo</a>
+        </div>
+      </div>
+
+      <div class="before-after">
+        <div class="ba-before">
+          <p class="ba-label">What goes in</p>
+          <p class="ba-value">1 plan file</p>
+        </div>
+        <div class="ba-after">
+          <p class="ba-label">What comes out, in one run</p>
+          <p class="ba-value">3 launch files</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h4>The problem it solves</h4>
+          <p>An approved media plan gets re-typed into each platform's upload format: budgets, ad copy, tracking links and settings. Mistakes slip in at that handoff, and they cost real money before anyone sees them.</p>
+        </div>
+        <div>
+          <h4>What it gives me</h4>
+          <p>A Google Ads Editor file, a Meta Ads Manager file and a launch summary with the budget table, two forecasts, every warning and the manual steps that cannot be bulk uploaded.</p>
+        </div>
+      </div>
+
+      <figure class="diagram">
+        <a href="launcher-workflow.svg" target="_blank" rel="noopener" aria-label="Open the workflow diagram at full size">
+          <img src="launcher-workflow.svg" width="1360" height="620" alt="Workflow diagram. An approved plan in one YAML file goes through guardrail checks, where errors stop the build and warnings are built paused, then through a forecast with cautious and best-case scenarios and two stress tests. It produces a Google Ads Editor file, a Meta bulk import file and a launch summary. A person previews the files in each tool before anything is enabled." loading="lazy">
+        </a>
+        <figcaption>The workflow, from one approved plan to launch-ready files. Select the image to open it full size.</figcaption>
+      </figure>
+
+      <div class="onepager">
+        <h3>Why I built it</h3>
+        <p class="onepager-lede">A plan that is right on paper can still lose money on its way into the platforms.</p>
+        <div class="onepager-grid">
+          <div>
+            <h4>The need</h4>
+            <p>On a mock B2B SaaS account, two months of data showed what a careless handoff costs. Adding a new market to a shared budget cut every US campaign by about 31%, and that market spent $15K with zero reported conversions.</p>
+          </div>
+          <div>
+            <h4>The design choice</h4>
+            <p>Code checks the plan, so the same plan always gets the same verdict, and 12 tests lock the rules in. Errors stop the build. Placeholders, missing creative and unverified markets never go live, because they are built paused.</p>
+          </div>
+          <div>
+            <h4>The result</h4>
+            <p>The approved December plan builds with no errors: 7 campaigns and $119,100 of a $120,000 cap. The forecast is 439 trials at a $271 blended CPA against a $250 to $280 target. These are forecasts, not results.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottleneck">
+        <h3>Guardrails, and the data behind each</h3>
+        <p class="bn-intro">Every rule exists because something in the data went wrong first. That is the difference between a checklist and a set of guardrails.</p>
+        <table class="fixes">
+          <caption class="sr-only">Guardrails the builder enforces and why</caption>
+          <thead>
+            <tr><th scope="col">The rule</th><th scope="col">Why it exists</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">No shared budgets</th>
+              <td>Adding the UK to a shared budget cut every US campaign by about 31%, and the UK converted nothing.</td>
+            </tr>
+            <tr>
+              <th scope="row">Platform split and a hard spend cap</th>
+              <td>The approved split is $69,150 on Meta and $49,950 on Google. A plan over the $120K cap does not build.</td>
+            </tr>
+            <tr>
+              <th scope="row">Forecast CPA must land in $250 to $280</th>
+              <td>The plan has to pay for itself on paper before it goes anywhere.</td>
+            </tr>
+            <tr>
+              <th scope="row">Source tags on every link</th>
+              <td>The analytics tool reconciles on the traffic source, so every URL carries the right one.</td>
+            </tr>
+            <tr>
+              <th scope="row">One concept per test ad set</th>
+              <td>Each idea gets a clean read, and the test budget is not pooled where it can starve new ads.</td>
+            </tr>
+            <tr>
+              <th scope="row">Unverified market means paused, $0</th>
+              <td>The UK spent $15K with no reported conversions. A zero budget is only allowed on a gated campaign.</td>
+            </tr>
+            <tr>
+              <th scope="row">Ad text length limits</th>
+              <td>The first run caught a 32-character headline in a 30-character slot.</td>
+            </tr>
+            <tr>
+              <th scope="row">Placeholders and missing creative build paused</th>
+              <td>Nothing half-finished goes live.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="bn-intro">What it does not do: it is a dry run. It writes files and never calls the Meta or Google APIs, and a person previews each import before enabling anything. Performance Max asset groups cannot be bulk uploaded, so those stay a manual step.</p>
       </div>
     </article>
   </section>

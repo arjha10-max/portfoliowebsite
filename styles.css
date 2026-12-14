@@ -176,6 +176,7 @@ h1 {
 /* AI agent */
 .agent h4, .teach h4 { font-size: 19px; font-weight: 700; margin-bottom: 8px; }
 .agent p, .teach p { color: #2b2f3a; }
+.agent + .agent { margin-top: 96px; padding-top: 64px; border-top: 1px solid var(--line); }
 
 .before-after {
   display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px;
